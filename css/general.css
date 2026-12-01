@@ -896,6 +896,7 @@
   /* About */
   .about-hero {
     padding-top: 30px;
+    padding-bottom: 10px;
   }
   .about-hero .story-tit .sect h2 {
     font-size: 32px;
@@ -937,6 +938,9 @@
   }
   .high-skilled .coders .coders-image img {
     max-width: 45%;
+  }
+  .team-meet {
+    padding: 20px;
   }
   .team-meet .team-pers {
     justify-content: center;
